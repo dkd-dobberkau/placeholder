@@ -1,0 +1,25 @@
+{
+    "name": "wortfreunde/placeholder",
+    "type": "typo3-cms-extension",
+    "description": "Local placeholder image generator for TYPO3",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": "^8.3",
+        "typo3/cms-core": "^13.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Wortfreunde\\Placeholder\\": "Classes/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Wortfreunde\\Placeholder\\Tests\\": "Tests/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "placeholder"
+        }
+    }
+}
