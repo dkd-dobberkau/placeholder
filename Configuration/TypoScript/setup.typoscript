@@ -1,0 +1,12 @@
+tt_content.placeholder_image = FLUIDTEMPLATE
+tt_content.placeholder_image {
+    templateName = Placeholder
+    templateRootPaths.10 = EXT:placeholder/Resources/Private/Templates/ContentElements/
+    dataProcessing {
+        10 = TYPO3\CMS\Frontend\DataProcessing\FlexFormProcessor
+        10 {
+            fieldName = pi_flexform
+            as = settings
+        }
+    }
+}

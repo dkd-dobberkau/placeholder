@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<T3DataStructure>
+    <meta>
+        <langDisable>1</langDisable>
+    </meta>
+    <sheets>
+        <sDEF>
+            <ROOT>
+                <sheetTitle>Placeholder Settings</sheetTitle>
+                <type>array</type>
+                <el>
+                    <settings.width>
+                        <label>Width (px)</label>
+                        <config>
+                            <type>number</type>
+                            <size>10</size>
+                            <range>
+                                <lower>1</lower>
+                                <upper>3000</upper>
+                            </range>
+                            <default>600</default>
+                        </config>
+                    </settings.width>
+                    <settings.height>
+                        <label>Height (px)</label>
+                        <config>
+                            <type>number</type>
+                            <size>10</size>
+                            <range>
+                                <lower>1</lower>
+                                <upper>3000</upper>
+                            </range>
+                            <default>400</default>
+                        </config>
+                    </settings.height>
+                    <settings.bg>
+                        <label>Background Color (hex, without #)</label>
+                        <config>
+                            <type>input</type>
+                            <size>10</size>
+                            <default>cccccc</default>
+                            <eval>trim</eval>
+                            <placeholder>cccccc</placeholder>
+                        </config>
+                    </settings.bg>
+                    <settings.textColor>
+                        <label>Text Color (hex, without #)</label>
+                        <config>
+                            <type>input</type>
+                            <size>10</size>
+                            <default>333333</default>
+                            <eval>trim</eval>
+                            <placeholder>333333</placeholder>
+                        </config>
+                    </settings.textColor>
+                    <settings.text>
+                        <label>Display Text (leave empty for WxH)</label>
+                        <config>
+                            <type>input</type>
+                            <size>40</size>
+                            <max>100</max>
+                            <eval>trim</eval>
+                        </config>
+                    </settings.text>
+                    <settings.format>
+                        <label>Image Format</label>
+                        <config>
+                            <type>select</type>
+                            <renderType>selectSingle</renderType>
+                            <items>
+                                <numIndex index="0">
+                                    <label>PNG</label>
+                                    <value>png</value>
+                                </numIndex>
+                                <numIndex index="1">
+                                    <label>SVG</label>
+                                    <value>svg</value>
+                                </numIndex>
+                                <numIndex index="2">
+                                    <label>WebP</label>
+                                    <value>webp</value>
+                                </numIndex>
+                            </items>
+                            <default>png</default>
+                        </config>
+                    </settings.format>
+                </el>
+            </ROOT>
+        </sDEF>
+    </sheets>
+</T3DataStructure>

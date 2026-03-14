@@ -1,0 +1,27 @@
+tt_content.placeholder_image = FLUIDTEMPLATE
+tt_content.placeholder_image {
+    templateName = Placeholder
+    templateRootPaths {
+        0 = EXT:placeholder/Resources/Private/Templates/ContentElements/
+    }
+    layoutRootPaths {
+        0 = EXT:fluid_styled_content/Resources/Private/Layouts/
+    }
+    partialRootPaths {
+        0 = EXT:fluid_styled_content/Resources/Private/Partials/
+    }
+    variables {
+        phWidth = TEXT
+        phWidth.data = flexform:pi_flexform:settings.width
+        phHeight = TEXT
+        phHeight.data = flexform:pi_flexform:settings.height
+        phBg = TEXT
+        phBg.data = flexform:pi_flexform:settings.bg
+        phTextColor = TEXT
+        phTextColor.data = flexform:pi_flexform:settings.textColor
+        phText = TEXT
+        phText.data = flexform:pi_flexform:settings.text
+        phFormat = TEXT
+        phFormat.data = flexform:pi_flexform:settings.format
+    }
+}

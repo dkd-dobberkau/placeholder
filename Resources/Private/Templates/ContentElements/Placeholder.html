@@ -1,0 +1,21 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+      xmlns:ph="http://typo3.org/ns/Wortfreunde/Placeholder/ViewHelpers"
+      data-namespace-typo3-fluid="true">
+
+<f:layout name="Default" />
+
+<f:section name="Main">
+    <f:if condition="{phWidth}">
+        <ph:image
+            width="{phWidth}"
+            height="{phHeight}"
+            bg="{f:if(condition: phBg, then: phBg, else: 'cccccc')}"
+            textColor="{f:if(condition: phTextColor, then: phTextColor, else: '333333')}"
+            text="{phText}"
+            format="{f:if(condition: phFormat, then: phFormat, else: 'png')}"
+            alt="{f:if(condition: data.header, then: data.header, else: 'Placeholder')}"
+        />
+    </f:if>
+</f:section>
+
+</html>
